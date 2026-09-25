@@ -1,4 +1,4 @@
-﻿# North Star — AI Customer Support Chatbot
+# North Star — AI Customer Support Chatbot
 ![Python](https://img.shields.io/badge/python-3.11-blue)
 ![FastAPI](https://img.shields.io/badge/backend-FastAPI-009688)
 ![React](https://img.shields.io/badge/frontend-React_18-61DAFB)
@@ -30,6 +30,12 @@
 ### Demo Video
 
 https://github.com/user-attachments/assets/b418d176-05c9-449b-9ff2-4a1c6c555221
+
+---
+
+## 📚 Contents
+
+[The Problem](#the-problem) · [What It Does](#what-it-does) · [Demo](#demo) · [Tech Stack](#tech-stack) · [Conversation Flows](#conversation-flows-detail) · [Project Structure](#project-structure) · [Run Locally](#run-locally) · [Known Limitations](#known-limitations) · [Roadmap](#roadmap) · [License](#license)
 
 ---
 
@@ -195,14 +201,14 @@ GROQ_API_KEY=your_groq_api_key_here
 
 ---
 
-## What I'd Add Next
+## Roadmap
 
-- **Deploy** backend to Render and frontend to Vercel/Streamlit for a live demo link
-- **User authentication** - link order numbers to real accounts
-- **WebSocket streaming** - token-by-token response like ChatGPT
-- **Conversation memory** - remember context across sessions
-- **Analytics dashboard** - track which flows are hit most, drop-off points
-- **Multi-language support** - serve North American + international customers
+- [ ] **Deploy** backend to Render and frontend to Vercel/Streamlit for a live demo link
+- [ ] **User authentication** - link order numbers to real accounts
+- [ ] **WebSocket streaming** - token-by-token response like ChatGPT
+- [ ] **Conversation memory** - remember context across sessions
+- [ ] **Analytics dashboard** - track which flows are hit most, drop-off points
+- [ ] **Multi-language support** - serve North American + international customers
 
 ---
 
@@ -210,6 +216,11 @@ GROQ_API_KEY=your_groq_api_key_here
 
 MIT - see [LICENSE](LICENSE).
 
+## Author
+
+**Ayush Singh Tomar**
+[GitHub](https://github.com/ayush-s-tomar) · [LinkedIn](https://www.linkedin.com/in/ayushsinghtomar) · [Portfolio](https://ayush-s-tomar.vercel.app)
+
 ---
 
-*Part of my AI developer portfolio - agents that do real, autonomous work, not chatbots with a prompt. See also: [SalesAgent](https://github.com/ayush-s-tomar/salesagent), an autonomous B2B lead research and outreach agent.*
+*Part of my AI developer portfolio — a conversational agent that routes on real intent and hands off honestly when it can't help, not a static FAQ widget. See also: [SalesAgent](https://github.com/ayush-s-tomar/salesagent), an autonomous B2B lead research and outreach agent.*
