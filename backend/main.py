@@ -107,10 +107,9 @@ async def chat(req: ChatRequest):
     ] + [{"role": m.role, "content": m.content} for m in req.messages]
 
     response = client.chat.completions.create(
-        model="openai/gpt-oss-120b",
-        extra_body={"reasoning_effort": "low"},
+        model="llama-3.3-70b-versatile",
         messages=messages_for_llm,
-        max_tokens=1000,
+        max_tokens=300,
         temperature=0.6,
     )
 
